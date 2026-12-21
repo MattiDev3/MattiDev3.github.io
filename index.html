@@ -2081,7 +2081,7 @@ const donate=async sku=>{const d=DONS.find(x=>x[0]===sku);if(!d)return;
   catch(e){const m=document.getElementById('donMsg');if(m)m.textContent=TR('Le don n’a pas abouti. Aucun montant n’a été débité.')}};
 /* ---------- classement : top 10 arcade infini, pseudo + icône ---------- */
 // Version Google Play : remplir avec la configuration du projet Firebase (Authentification anonyme + Firestore).
-const FBCFG={apiKey:'',projectId:''};
+const FBCFG={apiKey:"AIzaSyAFvxs-9sXFifHCCwbmsAbP9m2sHGozOfU",projectId:"orbite-73aa7"};
 const AVB=[['#8ff9e0','#0b6656','#c6fff2','#2a9c86'],['#8fbcff','#132a66','#d2e4ff','#3a5fb0'],['#e597ff','#4e1270','#f5d2ff','#9a3cc0'],['#93deff','#134b86','#d6f2ff','#3f86c8'],['#c0a4ff','#32197e','#e2d6ff','#6a4cc8'],['#5368b8','#0c1233','#9aaae6','#2a3670'],['#4a66de','#0a0f33','#aebcff','#2f42a8'],['#ffb878','#7e2152','#ffdcb6','#c0507a'],['#bff7a8','#2a7128','#e4ffd6','#5aa84a'],['#ffcb7a','#963f00','#ffe6b8','#d07a1a'],['#5fa8ff','#0c2058','#b8dcff','#2f5aa8'],['#ffa6c6','#8e1249','#ffd6e6','#d04a80'],['#ff8686','#7c1020','#ffc6c6','#c03a48'],['#fff2b0','#d97f00','#fff9dc','#f0b020'],['#ffa45a','#4a1000','#ffd4a4','#a83a0a'],['#7448da','#140838','#c0a8ff','#4a2a9a']];
 const AVO='#1a0f2e';
 const avEyes=(c,x,y,o={})=>SKF.eyes(c,x,y,o.h??1.57,{col:AVO,noblink:true,...o});
